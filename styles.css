@@ -1,0 +1,8 @@
+.auto-librarian-status-btn {
+  cursor: pointer;
+  padding: 0 8px;
+  border-radius: 4px;
+}
+.auto-librarian-status-btn:hover {
+  background: var(--background-modifier-hover);
+}

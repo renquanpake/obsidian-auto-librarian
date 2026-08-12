@@ -1,0 +1,17 @@
+{
+  "name": "obsidian-auto-librarian",
+  "version": "1.0.0",
+  "description": "Obsidian plugin: AI-powered note organization with SiliconFlow API",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.7.2",
+    "tslib": "^2.8.0",
+    "typescript": "^5.6.0"
+  }
+}

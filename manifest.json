@@ -1,0 +1,10 @@
+{
+  "id": "auto-librarian",
+  "name": "Auto Librarian",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "AI note organizer: classify, clean logs, semantic linking via SiliconFlow API",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

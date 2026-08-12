@@ -1,0 +1,5 @@
+node_modules/
+data.json
+*.map
+.DS_Store
+*.env
